@@ -60,7 +60,11 @@ Tp15-cours2/
 ### 2. Gestion des Transactions & Exceptions (`addTransaction`, `transactionStats`)
 ![GraphiQL Transactions](docs/images/02-graphiql-transactions-stats.png)
 
----
+### 3. Exécution en direct : Console H2 & GraphiQL
+![Console H2 Live](docs/images/03-h2-console-live.jpg)
+![GraphiQL Live](docs/images/04-graphiql-live.png)
+
+---![img.png](img.pn
 
 ## 🚀 Lancement & Tests
 
